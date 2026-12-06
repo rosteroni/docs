@@ -1,0 +1,6 @@
+---
+const version = import.meta.env.PUBLIC_SITE_VERSION ?? 'dev';
+---
+<footer data-site-version={version}>
+  <p>Rosteroni Docs · version <code>{version}</code></p>
+</footer>
